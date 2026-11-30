@@ -7,8 +7,8 @@ export const personalInfo = {
   fullName: "Mohamed Khaled Hamed",
   title: "Full Stack PHP Developer",
   subtitle: "Backend / Full Stack PHP Developer",
-  email: "mohamedkhaled@example.com", // ← غيّر الإيميل بتاعك
-  phone: "+20 XXX XXX XXXX", // ← غيّر رقمك
+  email: "mohamedkhaled8437@gmail.com", // ← غيّر الإيميل بتاعك
+  phone: "+20 1018800983", // ← غيّر رقمك
   location: "Mansoura, Egypt",
   linkedin: "https://linkedin.com/in/", // ← حط لينك LinkedIn بتاعك
   github: "https://github.com/", // ← حط لينك GitHub بتاعك
@@ -107,7 +107,8 @@ export const education = [
     institution: "Faculty of Computers & Information — Mansoura University",
     department: "Systems and Information",
     date: "2022 – 2026 (Expected)",
-    description: "Currently in the third year, studying systems and information with a focus on software engineering and database systems.",
+    description:
+      "Currently in the third year, studying systems and information with a focus on software engineering and database systems.",
   },
 ];
 
