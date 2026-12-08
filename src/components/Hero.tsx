@@ -1,8 +1,8 @@
 "use client";
 
 import { personalInfo } from "@/data/portfolio-data";
-import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
-import { HiDownload, HiArrowDown } from "react-icons/hi";
+import { FaGithub, FaLinkedin, FaFacebook, FaEnvelope } from "react-icons/fa";
+import { HiDocumentText, HiArrowDown } from "react-icons/hi";
 
 export default function Hero() {
   const scrollToAbout = () => {
@@ -42,9 +42,7 @@ export default function Hero() {
 
         {/* Description */}
         <p className="text-gray-400 max-w-2xl mx-auto mb-10 leading-relaxed fade-in-up">
-          Building robust backend systems and full-stack web applications with
-          Laravel & modern PHP. CS student at Mansoura University with a passion
-          for clean, scalable code.
+          {personalInfo.heroDescription}
         </p>
 
         {/* CTA Buttons */}
@@ -59,7 +57,7 @@ export default function Hero() {
             href="/cv"
             className="px-8 py-3 border border-cyan-500 text-cyan-400 hover:bg-cyan-500/10 font-semibold rounded-lg transition-all flex items-center justify-center gap-2"
           >
-            <HiDownload size={18} />
+            <HiDocumentText size={18} />
             My CV
           </a>
         </div>
@@ -71,6 +69,7 @@ export default function Hero() {
               href={personalInfo.github}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="GitHub"
               className="text-gray-400 hover:text-cyan-400 transition-colors"
             >
               <FaGithub size={24} />
@@ -81,13 +80,26 @@ export default function Hero() {
               href={personalInfo.linkedin}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="LinkedIn"
               className="text-gray-400 hover:text-cyan-400 transition-colors"
             >
               <FaLinkedin size={24} />
             </a>
           )}
+          {personalInfo.facebook && (
+            <a
+              href={personalInfo.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="text-gray-400 hover:text-cyan-400 transition-colors"
+            >
+              <FaFacebook size={24} />
+            </a>
+          )}
           <a
             href={`mailto:${personalInfo.email}`}
+            aria-label="Email"
             className="text-gray-400 hover:text-cyan-400 transition-colors"
           >
             <FaEnvelope size={24} />
@@ -97,6 +109,7 @@ export default function Hero() {
         {/* Scroll indicator */}
         <button
           onClick={scrollToAbout}
+          aria-label="Scroll to About"
           className="animate-bounce text-gray-500 hover:text-cyan-400 transition-colors"
         >
           <HiArrowDown size={28} />

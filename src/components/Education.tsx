@@ -1,6 +1,6 @@
 "use client";
 
-import { personalInfo, education } from "@/data/portfolio-data";
+import { education } from "@/data/portfolio-data";
 import { FaGraduationCap } from "react-icons/fa";
 
 export default function Education() {

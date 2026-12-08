@@ -1,10 +1,13 @@
 "use client";
 
+import { useState } from "react";
 import { aboutMe, personalInfo } from "@/data/portfolio-data";
 import Image from "next/image";
 import { FaMapMarkerAlt } from "react-icons/fa";
 
 export default function About() {
+  const [imgError, setImgError] = useState(false);
+
   return (
     <section id="about" className="py-20">
       <div className="max-w-6xl mx-auto px-4">
@@ -20,23 +23,21 @@ export default function About() {
           {/* Image */}
           <div className="flex justify-center">
             <div className="relative w-72 h-72 rounded-2xl overflow-hidden border-2 border-cyan-400/30 glow">
-              <Image
-                src={personalInfo.profileImage}
-                alt={personalInfo.fullName}
-                fill
-                className="object-cover"
-                onError={(e) => {
-                  // Fallback placeholder
-                  const target = e.target as HTMLImageElement;
-                  target.style.display = "none";
-                }}
-              />
-              {/* Fallback avatar */}
-              <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center">
-                <span className="text-7xl font-bold text-cyan-400/60">
-                  {personalInfo.name.charAt(0)}
-                </span>
-              </div>
+              {!imgError && personalInfo.profileImage ? (
+                <Image
+                  src={personalInfo.profileImage}
+                  alt={personalInfo.fullName}
+                  fill
+                  className="object-cover"
+                  onError={() => setImgError(true)}
+                />
+              ) : (
+                <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center">
+                  <span className="text-7xl font-bold text-cyan-400/60">
+                    {personalInfo.name.charAt(0)}
+                  </span>
+                </div>
+              )}
             </div>
           </div>
 
@@ -53,9 +54,11 @@ export default function About() {
               {personalInfo.location}
             </p>
 
-            <p className="text-gray-400 leading-relaxed mb-8 whitespace-pre-line">
-              {aboutMe.description}
-            </p>
+            <div className="space-y-4 text-gray-400 leading-relaxed mb-8">
+              {aboutMe.paragraphs.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
+            </div>
 
             {/* Highlights */}
             <div className="space-y-3">
