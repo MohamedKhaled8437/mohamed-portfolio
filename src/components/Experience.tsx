@@ -1,14 +1,22 @@
 "use client";
 
-import { trainings, certificates } from "@/data/portfolio-data";
+import { useState } from "react";
+import Image from "next/image";
+import { trainings } from "@/data/portfolio-data";
 import {
   FaCertificate,
   FaExternalLinkAlt,
   FaGraduationCap,
   FaMapMarkerAlt,
+  FaTimes,
 } from "react-icons/fa";
 
 export default function Experience() {
+  const [activeCertificate, setActiveCertificate] = useState<{
+    title: string;
+    image: string;
+  } | null>(null);
+
   return (
     <section id="training" className="py-20 bg-white/[0.02]">
       <div className="max-w-6xl mx-auto px-4">
@@ -20,7 +28,7 @@ export default function Experience() {
           <div className="w-20 h-1 bg-cyan-400 mx-auto mt-4 rounded-full" />
         </div>
 
-        {/* Training Timeline */}
+        {/* Training Timeline (each training & certificate shown once) */}
         <div className="relative">
           {/* Timeline line */}
           <div className="absolute left-0 md:left-1/2 transform md:-translate-x-px top-0 bottom-0 w-0.5 bg-cyan-400/20" />
@@ -28,7 +36,7 @@ export default function Experience() {
           {trainings.map((item, index) => (
             <div
               key={index}
-              className={`relative flex flex-col md:flex-row gap-8 mb-12 ${
+              className={`relative flex flex-col md:flex-row gap-8 mb-12 last:mb-0 ${
                 index % 2 === 0 ? "md:flex-row-reverse" : ""
               }`}
             >
@@ -52,6 +60,7 @@ export default function Experience() {
                         href={item.organizationUrl}
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label={`${item.organization} link`}
                         className="text-gray-500 hover:text-cyan-400 transition-colors"
                       >
                         <FaExternalLinkAlt size={12} />
@@ -72,7 +81,7 @@ export default function Experience() {
                     </span>
                     {item.credentialId && (
                       <span className="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-gray-400">
-                        ID: {item.credentialId}
+                        Student ID: {item.credentialId}
                       </span>
                     )}
                   </div>
@@ -81,6 +90,34 @@ export default function Experience() {
                     <p className="text-gray-400 text-sm leading-relaxed mb-4">
                       {item.description}
                     </p>
+                  )}
+
+                  {/* Certificate Preview & View Certificate Button */}
+                  {item.certificateImage && (
+                    <div className="mb-4 p-3 rounded-lg bg-white/[0.03] border border-white/10">
+                      <div className="relative w-full h-44 rounded-md overflow-hidden mb-3 border border-white/10">
+                        <Image
+                          src={item.certificateImage}
+                          alt={`${item.title} Certificate`}
+                          fill
+                          sizes="(max-width: 768px) 100vw, 450px"
+                          className="object-cover"
+                        />
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setActiveCertificate({
+                            title: item.title,
+                            image: item.certificateImage as string,
+                          })
+                        }
+                        className="w-full py-2 px-4 rounded-lg bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-400 border border-cyan-400/30 text-sm font-medium transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                      >
+                        <FaCertificate size={14} />
+                        View Certificate
+                      </button>
+                    </div>
                   )}
 
                   {/* Tags */}
@@ -99,35 +136,43 @@ export default function Experience() {
             </div>
           ))}
         </div>
-
-        {/* Certifications Strip */}
-        {certificates.length > 0 && (
-          <div className="mt-8 grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
-            {certificates.map((cert, index) => (
-              <div
-                key={index}
-                className="card p-5 flex items-start gap-4 border-cyan-400/20"
-              >
-                <div className="p-3 rounded-lg bg-cyan-400/10 text-cyan-400 flex-shrink-0">
-                  <FaCertificate size={20} />
-                </div>
-                <div>
-                  <h4 className="text-white font-semibold text-sm mb-1">
-                    {cert.name}
-                  </h4>
-                  <p className="text-cyan-400/80 text-xs mb-1">{cert.issuer}</p>
-                  <div className="flex flex-wrap gap-2 text-gray-500 text-xs">
-                    <span>{cert.date}</span>
-                    {cert.credentialId && (
-                      <span>• Student ID: {cert.credentialId}</span>
-                    )}
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
       </div>
+
+      {/* Certificate Lightbox Modal */}
+      {activeCertificate && (
+        <div
+          className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4"
+          onClick={() => setActiveCertificate(null)}
+        >
+          <div
+            className="relative max-w-4xl w-full bg-[#111111] border border-white/15 rounded-xl p-4 shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-center justify-between mb-3">
+              <h4 className="text-white font-semibold text-sm sm:text-base">
+                {activeCertificate.title}
+              </h4>
+              <button
+                type="button"
+                onClick={() => setActiveCertificate(null)}
+                aria-label="Close certificate preview"
+                className="p-2 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
+              >
+                <FaTimes size={16} />
+              </button>
+            </div>
+            <div className="relative w-full aspect-[1600/1131] rounded-lg overflow-hidden bg-white">
+              <Image
+                src={activeCertificate.image}
+                alt={activeCertificate.title}
+                fill
+                sizes="(max-width: 1024px) 100vw, 896px"
+                className="object-contain"
+              />
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 }

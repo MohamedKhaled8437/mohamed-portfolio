@@ -6,7 +6,6 @@ import {
   skillGroups,
   projects,
   trainings,
-  certificates,
   education,
 } from "@/data/portfolio-data";
 
@@ -70,7 +69,7 @@ export default function CVPage() {
             {personalInfo.title}
           </p>
 
-          {/* 2. Contact Information (plain text for ATS readability) */}
+          {/* 2. Contact Information */}
           <p className="text-[11px] text-gray-700 mt-1.5 flex flex-wrap justify-center gap-x-2 gap-y-0.5">
             <span>{personalInfo.location}</span>
             <span>|</span>
@@ -172,7 +171,7 @@ export default function CVPage() {
           </div>
         </section>
 
-        {/* 6. Training & Certifications */}
+        {/* 6. Training & Certifications (listed once, no duplication) */}
         <section className="mb-3">
           <h2 className="text-xs font-bold uppercase tracking-wider border-b border-black pb-0.5 mb-1.5">
             Training &amp; Certifications
@@ -198,25 +197,6 @@ export default function CVPage() {
               </div>
             ))}
           </div>
-
-          {certificates.length > 0 && (
-            <div className="mt-1.5 pt-1 border-t border-gray-200">
-              <p className="text-[11px] font-bold text-black mb-0.5">
-                Certifications:
-              </p>
-              <ul className="list-disc list-inside text-[11px] text-gray-800 space-y-0.5">
-                {certificates.map((cert, index) => (
-                  <li key={index}>
-                    <span className="font-semibold text-black">
-                      {cert.name}
-                    </span>{" "}
-                    — {cert.issuer} ({cert.date})
-                    {cert.credentialId ? ` | ID: ${cert.credentialId}` : ""}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
         </section>
 
         {/* 7. Education */}

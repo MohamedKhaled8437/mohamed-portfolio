@@ -56,6 +56,13 @@ export default function Projects() {
                     </div>
                   )}
 
+                  {/* Role Focus Badge */}
+                  {project.roleTag && (
+                    <span className="absolute top-3 left-3 z-10 text-[11px] font-medium px-2.5 py-1 rounded-full bg-black/75 text-cyan-400 border border-cyan-400/30 backdrop-blur-sm">
+                      {project.roleTag}
+                    </span>
+                  )}
+
                   {/* Overlay links (shown when links exist) */}
                   {(project.liveUrl || project.githubUrl) && (
                     <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4 z-10">

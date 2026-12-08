@@ -5,14 +5,15 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Mohamed Khaled | Full Stack PHP Developer",
+  title: "Mohamed Khaled | Full Stack PHP Developer | Backend-Focused",
   description:
-    "Portfolio of Mohamed Khaled Hamed — Full Stack PHP Developer specializing in Laravel, PHP, MySQL, and modern web development.",
+    "Portfolio of Mohamed Khaled Hamed — Full Stack PHP Developer | Backend-Focused, specializing in PHP, Laravel, MySQL, RESTful APIs, and scalable web applications.",
   keywords: [
     "Mohamed Khaled",
-    "Full Stack Developer",
-    "PHP Developer",
+    "Full Stack PHP Developer",
+    "Backend Developer",
     "Laravel Developer",
+    "PHP Developer",
     "Portfolio",
   ],
 };
