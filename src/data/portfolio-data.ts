@@ -89,27 +89,26 @@ export const trainings: TrainingItem[] = [
 
 export const projects: ProjectItem[] = [
   {
-    title: "SchoolSync — School Management System",
+    title: "HR & Payroll Management System",
     roleTag: "Backend & Full Stack",
     description:
-      "A comprehensive full-stack school management platform built with Laravel 12. Features role-based dashboards for admins, teachers, and students covering class management, attendance tracking, grade recording, and real-time notifications.",
+      "A full-stack HR & Payroll web application built with Laravel 13 and PHP 8.3+. Manages employees, branches, departments, job titles, and monthly salary cycles with role-based access control (Admin & Salary Editor), Excel (.xlsx) export, and background queue workers for email payslips.",
     techStack: [
-      "PHP 8.4",
-      "Laravel 12",
-      "MySQL",
-      "Tailwind CSS",
-      "Blade",
-      "Pusher",
-      "Chart.js",
+      "PHP 8.3+",
+      "Laravel 13",
+      "MySQL / SQLite",
+      "Laravel Sanctum",
+      "Queue Workers",
+      "Bootstrap 5",
     ],
     features: [
-      "Role-Based Access Control (Admin, Teacher, Student)",
-      "Attendance & Grade Management with Relational Database Design",
-      "Real-Time Notifications via Pusher & Analytics Dashboard",
+      "Executive HR & Payroll Dashboard with Branch/Department Analytics",
+      "Role-Based Access Control (Admin & Salary Editor) with Dynamic Filtering",
+      "Excel (.xlsx) Payroll Export & Queued Email Payslip Dispatch",
     ],
     liveUrl: "",
     githubUrl: "",
-    image: "",
+    image: "/projects/hr-payroll.jpg",
   },
   {
     title: "Pato — Restaurant Landing Page",
@@ -127,10 +126,10 @@ export const projects: ProjectItem[] = [
     image: "/projects/pato.jpg",
   },
   {
-    title: "WordPress Websites & Customization Projects",
+    title: "Garderobe — WordPress E-Commerce Store",
     roleTag: "CMS",
     description:
-      "Designed and built responsive, user-friendly WordPress websites using Elementor, theme customization, and plugin management tools. Focused on clean layout structure, mobile responsiveness, and structured content workflows.",
+      "Designed and built a responsive Arabic/English WordPress e-commerce storefront (Garderobe) using Elementor, theme customization, and WooCommerce plugin management. Features product showcases, category blocks, newsletter signup, and mobile-first styling.",
     techStack: [
       "WordPress",
       "Elementor",
@@ -139,13 +138,13 @@ export const projects: ProjectItem[] = [
       "Responsive Design",
     ],
     features: [
-      "Custom responsive pages built with Elementor",
-      "Theme customization and plugin configuration",
-      "Mobile-first responsive styling across all viewports",
+      "Custom responsive storefront pages built with Elementor",
+      "Product catalog, category filtering, and WooCommerce plugin setup",
+      "Theme customization and mobile-first responsive styling",
     ],
     liveUrl: "",
     githubUrl: "",
-    image: "",
+    image: "/projects/wordpress.jpg",
   },
 ];
 
