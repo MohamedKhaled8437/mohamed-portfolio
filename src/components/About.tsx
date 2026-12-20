@@ -22,22 +22,28 @@ export default function About() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Image */}
           <div className="flex justify-center">
-            <div className="relative w-72 h-72 rounded-2xl overflow-hidden border-2 border-cyan-400/30 glow">
-              {!imgError && personalInfo.profileImage ? (
-                <Image
-                  src={personalInfo.profileImage}
-                  alt={personalInfo.fullName}
-                  fill
-                  className="object-cover"
-                  onError={() => setImgError(true)}
-                />
-              ) : (
-                <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center">
-                  <span className="text-7xl font-bold text-cyan-400/60">
-                    {personalInfo.name.charAt(0)}
-                  </span>
-                </div>
-              )}
+            <div className="relative p-1.5 rounded-3xl bg-gradient-to-br from-cyan-400/40 via-cyan-500/10 to-purple-500/30 glow">
+              <div className="relative w-72 h-72 sm:w-80 sm:h-80 rounded-2xl overflow-hidden bg-[#111111] group">
+                {!imgError && personalInfo.profileImage ? (
+                  <>
+                    <Image
+                      src={personalInfo.profileImage}
+                      alt={personalInfo.fullName}
+                      fill
+                      sizes="(max-width: 640px) 288px, 320px"
+                      className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                      onError={() => setImgError(true)}
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none" />
+                  </>
+                ) : (
+                  <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center">
+                    <span className="text-7xl font-bold text-cyan-400/60">
+                      {personalInfo.name.charAt(0)}
+                    </span>
+                  </div>
+                )}
+              </div>
             </div>
           </div>
 

@@ -43,7 +43,7 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/mohamed-khaled-132558375",
   github: "https://github.com/MohamedKhaled8437",
   facebook: "https://www.facebook.com/mohamed.khaled.523038?locale=ar_AR",
-  profileImage: "", // ← لو عايز تحط صورتك، حطها في public/profile.jpg واكتب "/profile.jpg" هنا
+  profileImage: "/profile.jpg",
 };
 
 export const aboutMe = {
