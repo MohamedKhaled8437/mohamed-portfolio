@@ -43,6 +43,7 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/mohamed-khaled-132558375",
   github: "https://github.com/MohamedKhaled8437",
   facebook: "https://www.facebook.com/mohamed.khaled.523038?locale=ar_AR",
+  instagram: "https://www.instagram.com/mohamed_5ald_/",
   profileImage: "/profile.jpg",
 };
 

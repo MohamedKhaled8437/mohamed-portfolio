@@ -1,7 +1,15 @@
 "use client";
 
 import { personalInfo } from "@/data/portfolio-data";
-import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaGithub, FaLinkedin, FaFacebook } from "react-icons/fa";
+import {
+  FaEnvelope,
+  FaPhone,
+  FaMapMarkerAlt,
+  FaGithub,
+  FaLinkedin,
+  FaFacebook,
+  FaInstagram,
+} from "react-icons/fa";
 import { HiPaperAirplane } from "react-icons/hi";
 import { useState, FormEvent } from "react";
 
@@ -37,14 +45,14 @@ export default function Contact() {
           {/* Contact Info */}
           <div className="space-y-6">
             <div className="card p-6 flex items-center gap-4">
-              <div className="p-3 bg-cyan-400/10 rounded-lg text-cyan-400">
+              <div className="p-3 bg-cyan-400/10 rounded-lg text-cyan-400 flex-shrink-0">
                 <FaEnvelope size={20} />
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="text-gray-400 text-sm">Email</p>
                 <a
                   href={`mailto:${personalInfo.email}`}
-                  className="text-white hover:text-cyan-400 transition-colors"
+                  className="text-white hover:text-cyan-400 transition-colors break-all text-sm sm:text-base"
                 >
                   {personalInfo.email}
                 </a>
@@ -103,9 +111,21 @@ export default function Contact() {
                   href={personalInfo.facebook}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="Facebook"
                   className="p-3 card text-gray-400 hover:text-cyan-400 transition-colors"
                 >
                   <FaFacebook size={22} />
+                </a>
+              )}
+              {personalInfo.instagram && (
+                <a
+                  href={personalInfo.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  className="p-3 card text-gray-400 hover:text-cyan-400 transition-colors"
+                >
+                  <FaInstagram size={22} />
                 </a>
               )}
             </div>

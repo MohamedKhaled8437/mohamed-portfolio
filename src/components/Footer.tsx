@@ -1,7 +1,13 @@
 "use client";
 
 import { personalInfo } from "@/data/portfolio-data";
-import { FaGithub, FaLinkedin, FaFacebook, FaHeart } from "react-icons/fa";
+import {
+  FaGithub,
+  FaLinkedin,
+  FaFacebook,
+  FaInstagram,
+  FaHeart,
+} from "react-icons/fa";
 
 export default function Footer() {
   return (
@@ -54,6 +60,17 @@ export default function Footer() {
                 className="text-gray-500 hover:text-cyan-400 transition-colors"
               >
                 <FaFacebook size={18} />
+              </a>
+            )}
+            {personalInfo.instagram && (
+              <a
+                href={personalInfo.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="text-gray-500 hover:text-cyan-400 transition-colors"
+              >
+                <FaInstagram size={18} />
               </a>
             )}
           </div>
