@@ -72,26 +72,26 @@ export default function Navbar() {
         }`}
       >
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16">
+          <div className="flex items-center justify-between h-20">
             {/* Top-left Avatar + Name Button (opens Profile Quick Card) */}
             <button
               type="button"
               onClick={() => setIsProfileOpen(true)}
               aria-label="Open profile card"
               title={personalInfo.fullName}
-              className="group flex items-center gap-3 cursor-pointer focus:outline-none"
+              className="group flex items-center gap-3.5 cursor-pointer focus:outline-none"
             >
-              <span className="relative w-10 h-10 rounded-full overflow-hidden ring-2 ring-cyan-400/50 group-hover:ring-cyan-400 group-hover:scale-105 transition-all flex-shrink-0">
+              <span className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden ring-2 ring-cyan-400/50 group-hover:ring-cyan-400 group-hover:scale-105 transition-all flex-shrink-0">
                 <Image
                   src={personalInfo.profileImage}
                   alt={personalInfo.fullName}
                   fill
                   unoptimized
-                  sizes="40px"
+                  sizes="56px"
                   className="object-cover object-top"
                 />
               </span>
-              <span className="text-base sm:text-lg font-bold text-white group-hover:text-cyan-400 transition-colors whitespace-nowrap">
+              <span className="text-lg sm:text-xl font-bold text-white group-hover:text-cyan-400 transition-colors whitespace-nowrap">
                 {personalInfo.name}
               </span>
             </button>
