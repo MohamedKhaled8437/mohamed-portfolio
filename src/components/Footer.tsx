@@ -6,7 +6,6 @@ import {
   FaLinkedin,
   FaFacebook,
   FaInstagram,
-  FaHeart,
 } from "react-icons/fa";
 
 export default function Footer() {
@@ -22,9 +21,8 @@ export default function Footer() {
           </p>
 
           {/* Center */}
-          <p className="text-gray-500 text-sm flex items-center gap-1">
-            Built with <FaHeart className="text-cyan-400" size={12} /> using
-            Next.js &amp; Tailwind CSS
+          <p className="text-gray-500 text-sm">
+            Built with Next.js &amp; Tailwind CSS
           </p>
 
           {/* Social */}

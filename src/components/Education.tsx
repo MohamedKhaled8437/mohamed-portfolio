@@ -27,9 +27,7 @@ export default function Education() {
               <p className="text-cyan-400 font-medium mb-1">
                 {edu.institution}
               </p>
-              <p className="text-gray-400 text-sm mb-1">
-                Department: {edu.department}
-              </p>
+              <p className="text-gray-300 text-sm mb-1">{edu.department}</p>
               <p className="text-gray-500 text-sm mb-4">{edu.date}</p>
               <p className="text-gray-400 text-sm leading-relaxed">
                 {edu.description}

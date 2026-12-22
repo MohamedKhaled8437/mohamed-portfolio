@@ -218,7 +218,7 @@ export default function CVPage() {
                 </p>
                 {project.features.length > 0 && (
                   <ul className="list-disc list-inside text-[10.5px] text-gray-800 mt-0.5 space-y-0.5">
-                    {project.features.slice(0, 2).map((feature, fIdx) => (
+                    {project.features.map((feature, fIdx) => (
                       <li key={fIdx}>{feature}</li>
                     ))}
                   </ul>
@@ -272,7 +272,7 @@ export default function CVPage() {
                 </p>
                 <p className="text-[10.5px] text-gray-800">{edu.institution}</p>
                 <p className="text-[10.5px] text-gray-700">
-                  Department: {edu.department} (Third Year)
+                  {edu.department} (Third Year)
                 </p>
               </div>
               <p className="text-[10.5px] text-gray-700 whitespace-nowrap">

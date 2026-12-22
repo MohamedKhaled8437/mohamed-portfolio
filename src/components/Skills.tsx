@@ -19,6 +19,9 @@ import {
   FaPlug,
   FaMobileAlt,
   FaShieldAlt,
+  FaBootstrap,
+  FaCheckCircle,
+  FaTasks,
 } from "react-icons/fa";
 import { SiPhp, SiLaravel, SiTailwindcss, SiMysql } from "react-icons/si";
 
@@ -27,14 +30,17 @@ const iconMap: Record<string, React.ReactNode> = {
   Laravel: <SiLaravel size={22} />,
   "Laravel Eloquent": <FaDatabase size={20} />,
   Middleware: <FaShieldAlt size={20} />,
+  "Laravel Queue Workers": <FaTasks size={20} />,
   MySQL: <SiMysql size={22} />,
   OOP: <FaCubes size={20} />,
   SQL: <FaDatabase size={20} />,
   "Database Design": <FaDatabase size={20} />,
   "API Development": <FaServer size={20} />,
+  PHPUnit: <FaCheckCircle size={20} />,
   HTML5: <FaHtml5 size={22} />,
   CSS3: <FaCss3Alt size={22} />,
   JavaScript: <FaJs size={22} />,
+  Bootstrap: <FaBootstrap size={22} />,
   "Tailwind CSS": <SiTailwindcss size={22} />,
   WordPress: <FaWordpress size={22} />,
   Elementor: <FaElementor size={22} />,

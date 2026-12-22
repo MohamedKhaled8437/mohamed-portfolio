@@ -20,6 +20,11 @@ export interface TrainingItem {
   tags: string[];
 }
 
+export interface ProjectScreenshot {
+  label: string;
+  src: string;
+}
+
 export interface ProjectItem {
   title: string;
   roleTag: string;
@@ -29,6 +34,7 @@ export interface ProjectItem {
   liveUrl: string;
   githubUrl: string;
   image: string;
+  screenshots?: ProjectScreenshot[];
 }
 
 export const personalInfo = {
@@ -37,7 +43,7 @@ export const personalInfo = {
   title: "Full Stack PHP Developer | Backend-Focused",
   subtitle: "Full Stack PHP Developer | Backend-Focused",
   heroDescription:
-    "Full Stack PHP Developer and Computer Science student at Mansoura University, with hands-on experience in PHP, Laravel, Eloquent ORM, Middleware, and MySQL. Backend-focused, with a strong interest in building scalable web applications, RESTful APIs, and efficient database solutions.",
+    "Full Stack PHP Developer and Computers & Information student at Mansoura University, with hands-on experience in PHP, Laravel, Eloquent ORM, Middleware, and MySQL. Backend-focused, with a strong interest in building scalable web applications, RESTful APIs, and efficient database solutions.",
   email: "mohamedkhaled8437@gmail.com",
   phone: "+20 1018800983",
   location: "Mansoura, Egypt",
@@ -52,14 +58,14 @@ export const personalInfo = {
 export const aboutMe = {
   paragraphs: [
     "I'm Mohamed Khaled, a third-year student at the Faculty of Computers & Information, Mansoura University, and a Backend-focused Full Stack PHP Developer.",
-    "I'm attending the 4-month Full Stack PHP training program at NTI (Oct 2026 – Jan 2027), gaining practical experience in PHP, Laravel, Laravel Eloquent, custom Middleware, MySQL, RESTful APIs, and relational database design.",
+    "I'm currently attending the 4-month Full Stack PHP training program at NTI (Oct 2026 – Jan 2027, In Progress), gaining practical experience in PHP, Laravel, Laravel Eloquent, custom Middleware, Laravel Queue Workers, MySQL, RESTful APIs, and relational database design.",
     "Additionally, I have supplementary knowledge of WordPress, Elementor, and website customization tools for building responsive websites.",
     "I'm passionate about developing efficient backend solutions, writing clean and scalable code, and gaining real-world experience through collaborative software projects.",
   ],
   highlights: [
     "🎓 3rd Year — Faculty of Computers & Information, Mansoura University",
-    "🏢 Department: Systems and Information",
-    "📜 NTI Full Stack PHP Training (4 Months · Oct 2026 – Jan 2027)",
+    "🏢 Department of Information Systems",
+    "📜 NTI Full Stack PHP Training (Oct 2026 – Jan 2027 · In Progress)",
     "🌐 Creativa WordPress with AI Training (40 Hours) — Completed",
     "💻 Focused on Backend Development using PHP & Laravel.",
   ],
@@ -70,21 +76,21 @@ export const trainings: TrainingItem[] = [
     title: "Full Stack PHP Development Trainee (4-Month Program)",
     organization: "National Telecommunication Institute (NTI)",
     organizationUrl: "",
-    date: "Oct 2026 – Jan 2027",
+    date: "Oct 2026 – Jan 2027 (In Progress)",
     location: "Mansoura, Egypt",
     description:
-      "Enrolled in a 4-month intensive Full Stack PHP training program (Oct 2026 – Jan 2027) covering PHP, Laravel, Laravel Eloquent ORM, Middleware, MySQL, and modern web development practices. Building web applications applying MVC architecture, RESTful APIs, authentication flows, and database design.",
+      "Currently enrolled in a 4-month intensive Full Stack PHP training program (Oct 2026 – Jan 2027, In Progress) covering PHP, Laravel, Laravel Eloquent ORM, Middleware, Laravel Queue Workers, MySQL, and modern web development practices. Building web applications applying MVC architecture, RESTful APIs, authentication flows, and database design.",
     highlights: [
-      "Developed backend modules with Laravel, Eloquent ORM relationships, and custom route Middleware.",
-      "Designed normalized MySQL schemas, implemented authentication flows, and built RESTful APIs.",
+      "Developing backend modules with Laravel, Eloquent ORM relationships, custom route Middleware, and Queue Workers.",
+      "Designing normalized MySQL schemas, implementing authentication flows, and building RESTful APIs.",
     ],
     tags: [
       "PHP",
       "Laravel",
       "Laravel Eloquent",
       "Middleware",
+      "Laravel Queue Workers",
       "MySQL",
-      "REST APIs",
     ],
   },
   {
@@ -110,23 +116,38 @@ export const projects: ProjectItem[] = [
     title: "HR & Payroll Management System",
     roleTag: "Backend & Full Stack",
     description:
-      "Full-stack HR & Payroll web application built with Laravel 13, PHP 8.3+, Laravel Eloquent ORM, and custom RoleMiddleware. Manages employees, branches, departments, job titles, and monthly salary cycles with role-based access control, Excel (.xlsx) export, and queued email payslips.",
+      "Full-stack HR & Payroll web application built with Laravel 13, PHP 8.3+, Laravel Eloquent ORM, and custom RoleMiddleware. Manages employees, branches, departments, job titles, and monthly salary cycles with role-based access control, Excel (.xlsx) export, and Laravel Queue Workers for email payslips.",
     techStack: [
       "PHP 8.3+",
       "Laravel 13",
       "Laravel Eloquent",
       "Middleware",
+      "Laravel Queue Workers",
+      "PHPUnit",
       "MySQL / SQLite",
-      "Queue Workers",
+      "Bootstrap",
     ],
     features: [
       "Implemented custom RoleMiddleware and Laravel Eloquent relationships across 7 relational models",
-      "Built an HR & Payroll Dashboard with workforce analytics, dynamic filtering, and .xlsx export",
-      "Automated monthly payslip email dispatch via Laravel Queue Workers and verified with PHPUnit tests",
+      "Built an HR & Payroll Dashboard with workforce analytics, dynamic filtering, Excel (.xlsx) export, and queued email payslips verified with PHPUnit tests",
     ],
     liveUrl: "",
     githubUrl: "https://github.com/MohamedKhaled8437/hr-payroll-system",
     image: "/projects/hr-payroll.jpg",
+    screenshots: [
+      {
+        label: "Executive HR & Payroll Dashboard",
+        src: "/projects/hr-payroll.jpg",
+      },
+      {
+        label: "Employees Directory & Filter",
+        src: "/projects/hr-payroll-employees.jpg",
+      },
+      {
+        label: "Monthly Salary & Payroll Editor",
+        src: "/projects/hr-payroll-salaries.jpg",
+      },
+    ],
   },
   {
     title: "Pato — Restaurant Landing Page",
@@ -172,19 +193,29 @@ export const skillGroups: SkillGroup[] = [
       "Laravel",
       "Laravel Eloquent",
       "Middleware",
+      "Laravel Queue Workers",
       "MySQL",
       "OOP",
       "SQL",
       "Database Design",
       "API Development",
+      "PHPUnit",
     ],
   },
   {
     category: "Frontend",
-    items: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS"],
+    items: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Tailwind CSS"],
   },
   {
-    category: "CMS",
+    category: "Concepts",
+    items: ["REST APIs", "MVC Architecture", "Authentication"],
+  },
+  {
+    category: "Tools",
+    items: ["Git", "GitHub"],
+  },
+  {
+    category: "CMS (Additional)",
     items: [
       "WordPress",
       "Elementor",
@@ -193,24 +224,16 @@ export const skillGroups: SkillGroup[] = [
       "Responsive Website Development",
     ],
   },
-  {
-    category: "Tools",
-    items: ["Git", "GitHub"],
-  },
-  {
-    category: "Concepts",
-    items: ["REST APIs", "MVC Architecture", "Authentication"],
-  },
 ];
 
 export const education = [
   {
-    degree: "Bachelor's in Computer Science",
+    degree: "Bachelor of Computers and Information",
     institution: "Faculty of Computers & Information — Mansoura University",
-    department: "Systems and Information",
-    date: "2024 – 2028 (Expected)",
+    department: "Department of Information Systems",
+    date: "2024 – 2028 (Expected Graduation: 2028)",
     description:
-      "Currently in the third year, studying Systems and Information with a focus on software engineering, backend development, and database systems.",
+      "Currently in the third year in the Department of Information Systems, focusing on software engineering, backend development, and database systems.",
   },
 ];
 
