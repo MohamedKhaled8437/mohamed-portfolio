@@ -52,20 +52,41 @@ export const personalInfo = {
 export const aboutMe = {
   paragraphs: [
     "I'm Mohamed Khaled, a third-year student at the Faculty of Computers & Information, Mansoura University, and a Backend-focused Full Stack PHP Developer.",
-    "I have completed the Full Stack PHP training at NTI, gaining practical experience in PHP, Laravel, Laravel Eloquent, custom Middleware, MySQL, RESTful APIs, and relational database design.",
+    "I'm attending the 4-month Full Stack PHP training program at NTI (Oct 2026 – Jan 2027), gaining practical experience in PHP, Laravel, Laravel Eloquent, custom Middleware, MySQL, RESTful APIs, and relational database design.",
     "Additionally, I have supplementary knowledge of WordPress, Elementor, and website customization tools for building responsive websites.",
     "I'm passionate about developing efficient backend solutions, writing clean and scalable code, and gaining real-world experience through collaborative software projects.",
   ],
   highlights: [
     "🎓 3rd Year — Faculty of Computers & Information, Mansoura University",
     "🏢 Department: Systems and Information",
-    "📜 NTI Full Stack PHP Training — Completed",
+    "📜 NTI Full Stack PHP Training (4 Months · Oct 2026 – Jan 2027)",
     "🌐 Creativa WordPress with AI Training (40 Hours) — Completed",
     "💻 Focused on Backend Development using PHP & Laravel.",
   ],
 };
 
 export const trainings: TrainingItem[] = [
+  {
+    title: "Full Stack PHP Development Trainee (4-Month Program)",
+    organization: "National Telecommunication Institute (NTI)",
+    organizationUrl: "",
+    date: "Oct 2026 – Jan 2027",
+    location: "Mansoura, Egypt",
+    description:
+      "Enrolled in a 4-month intensive Full Stack PHP training program (Oct 2026 – Jan 2027) covering PHP, Laravel, Laravel Eloquent ORM, Middleware, MySQL, and modern web development practices. Building web applications applying MVC architecture, RESTful APIs, authentication flows, and database design.",
+    highlights: [
+      "Developed backend modules with Laravel, Eloquent ORM relationships, and custom route Middleware.",
+      "Designed normalized MySQL schemas, implemented authentication flows, and built RESTful APIs.",
+    ],
+    tags: [
+      "PHP",
+      "Laravel",
+      "Laravel Eloquent",
+      "Middleware",
+      "MySQL",
+      "REST APIs",
+    ],
+  },
   {
     title: "AI-Powered WordPress Training Program (40 Hours)",
     organization: "Creativa Innovation Hub (ITIDA / TIEC)",
@@ -81,27 +102,6 @@ export const trainings: TrainingItem[] = [
       "Configured plugins and applied AI-assisted workflows for content structuring and UI optimization.",
     ],
     tags: ["WordPress", "Elementor", "Theme Customization", "Responsive Design"],
-  },
-  {
-    title: "Full Stack PHP Development Trainee (Intensive Program)",
-    organization: "National Telecommunication Institute (NTI)",
-    organizationUrl: "",
-    date: "2025",
-    location: "Mansoura, Egypt",
-    description:
-      "Completed an intensive Full Stack PHP training program covering PHP, Laravel, Laravel Eloquent ORM, Middleware, MySQL, and modern web development practices. Built web applications applying MVC architecture, RESTful APIs, authentication flows, and database design.",
-    highlights: [
-      "Developed backend modules with Laravel, Eloquent ORM relationships, and custom route Middleware.",
-      "Designed normalized MySQL schemas, implemented authentication flows, and built RESTful APIs.",
-    ],
-    tags: [
-      "PHP",
-      "Laravel",
-      "Laravel Eloquent",
-      "Middleware",
-      "MySQL",
-      "REST APIs",
-    ],
   },
 ];
 
