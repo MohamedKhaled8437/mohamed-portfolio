@@ -16,6 +16,7 @@ export interface TrainingItem {
   credentialId?: string;
   certificateImage?: string;
   description: string;
+  highlights?: string[];
   tags: string[];
 }
 
@@ -36,10 +37,11 @@ export const personalInfo = {
   title: "Full Stack PHP Developer | Backend-Focused",
   subtitle: "Full Stack PHP Developer | Backend-Focused",
   heroDescription:
-    "Full Stack PHP Developer and Computer Science student at Mansoura University, with hands-on experience in PHP, Laravel, and MySQL. Backend-focused, with a strong interest in building scalable web applications, RESTful APIs, and efficient database solutions.",
+    "Full Stack PHP Developer and Computer Science student at Mansoura University, with hands-on experience in PHP, Laravel, Eloquent ORM, Middleware, and MySQL. Backend-focused, with a strong interest in building scalable web applications, RESTful APIs, and efficient database solutions.",
   email: "mohamedkhaled8437@gmail.com",
   phone: "+20 1018800983",
   location: "Mansoura, Egypt",
+  portfolioUrl: "https://mohamed-portfolio-bice-seven.vercel.app",
   linkedin: "https://www.linkedin.com/in/mohamed-khaled-132558375",
   github: "https://github.com/MohamedKhaled8437",
   facebook: "https://www.facebook.com/mohamed.khaled.523038?locale=ar_AR",
@@ -50,7 +52,7 @@ export const personalInfo = {
 export const aboutMe = {
   paragraphs: [
     "I'm Mohamed Khaled, a third-year student at the Faculty of Computers & Information, Mansoura University, and a Backend-focused Full Stack PHP Developer.",
-    "I have completed the Full Stack PHP training at NTI, gaining practical experience in PHP, Laravel, MySQL, RESTful APIs, and relational database design.",
+    "I have completed the Full Stack PHP training at NTI, gaining practical experience in PHP, Laravel, Laravel Eloquent, custom Middleware, MySQL, RESTful APIs, and relational database design.",
     "Additionally, I have supplementary knowledge of WordPress, Elementor, and website customization tools for building responsive websites.",
     "I'm passionate about developing efficient backend solutions, writing clean and scalable code, and gaining real-world experience through collaborative software projects.",
   ],
@@ -74,17 +76,32 @@ export const trainings: TrainingItem[] = [
     certificateImage: "/certificates/creativa-wordpress.jpg",
     description:
       "Completed a 40-hour AI-Powered WordPress training program at Creativa Innovation Hub, Mansoura (operated by Visioneering). Gained hands-on experience in Elementor, theme customization, plugin management, and responsive website development.",
+    highlights: [
+      "Built responsive e-commerce and business layouts using WordPress, Elementor, and theme customization.",
+      "Configured plugins and applied AI-assisted workflows for content structuring and UI optimization.",
+    ],
     tags: ["WordPress", "Elementor", "Theme Customization", "Responsive Design"],
   },
   {
-    title: "Full Stack PHP Development Training",
+    title: "Full Stack PHP Development Trainee (Intensive Program)",
     organization: "National Telecommunication Institute (NTI)",
     organizationUrl: "",
     date: "2025",
     location: "Mansoura, Egypt",
     description:
-      "Completed an intensive Full Stack PHP training program covering PHP, Laravel, MySQL, and modern web development practices. Built web applications applying MVC architecture, RESTful APIs, authentication flows, and database design.",
-    tags: ["PHP", "Laravel", "MySQL", "MVC Architecture", "REST APIs"],
+      "Completed an intensive Full Stack PHP training program covering PHP, Laravel, Laravel Eloquent ORM, Middleware, MySQL, and modern web development practices. Built web applications applying MVC architecture, RESTful APIs, authentication flows, and database design.",
+    highlights: [
+      "Developed backend modules with Laravel, Eloquent ORM relationships, and custom route Middleware.",
+      "Designed normalized MySQL schemas, implemented authentication flows, and built RESTful APIs.",
+    ],
+    tags: [
+      "PHP",
+      "Laravel",
+      "Laravel Eloquent",
+      "Middleware",
+      "MySQL",
+      "REST APIs",
+    ],
   },
 ];
 
@@ -93,37 +110,36 @@ export const projects: ProjectItem[] = [
     title: "HR & Payroll Management System",
     roleTag: "Backend & Full Stack",
     description:
-      "A full-stack HR & Payroll web application built with Laravel 13 and PHP 8.3+. Manages employees, branches, departments, job titles, and monthly salary cycles with role-based access control (Admin & Salary Editor), Excel (.xlsx) export, and background queue workers for email payslips.",
+      "Full-stack HR & Payroll web application built with Laravel 13, PHP 8.3+, Laravel Eloquent ORM, and custom RoleMiddleware. Manages employees, branches, departments, job titles, and monthly salary cycles with role-based access control, Excel (.xlsx) export, and queued email payslips.",
     techStack: [
       "PHP 8.3+",
       "Laravel 13",
+      "Laravel Eloquent",
+      "Middleware",
       "MySQL / SQLite",
-      "Laravel Sanctum",
       "Queue Workers",
-      "Bootstrap 5",
     ],
     features: [
-      "Executive HR & Payroll Dashboard with Branch/Department Analytics",
-      "Role-Based Access Control (Admin & Salary Editor) with Dynamic Filtering",
-      "Excel (.xlsx) Payroll Export & Queued Email Payslip Dispatch",
+      "Implemented custom RoleMiddleware and Laravel Eloquent relationships across 7 relational models",
+      "Built an HR & Payroll Dashboard with workforce analytics, dynamic filtering, and .xlsx export",
+      "Automated monthly payslip email dispatch via Laravel Queue Workers and verified with PHPUnit tests",
     ],
     liveUrl: "",
-    githubUrl: "",
+    githubUrl: "https://github.com/MohamedKhaled8437/hr-payroll-system",
     image: "/projects/hr-payroll.jpg",
   },
   {
     title: "Pato — Restaurant Landing Page",
     roleTag: "Frontend",
     description:
-      "A polished, responsive restaurant landing page featuring an elegant multi-section design with smooth scroll navigation, an interactive food menu with category filtering, customer testimonials carousel, and a reservation section — built with HTML5, CSS3, and vanilla JavaScript.",
-    techStack: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+      "Responsive multi-page restaurant website featuring an elegant layout with smooth scroll navigation, interactive menu filtering, reservation booking form, photo gallery, and testimonials carousel — built with HTML5, CSS3, Bootstrap, and JavaScript.",
+    techStack: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Responsive Design"],
     features: [
-      "Interactive Menu with Category Filtering",
-      "Testimonials Carousel & Image Gallery",
-      "Responsive Multi-Section Layout & Reservation Form",
+      "Interactive Menu with Category Filtering and Responsive Multi-Section Layout",
+      "Table Reservation Form, Image Gallery, and Testimonials Carousel",
     ],
-    liveUrl: "",
-    githubUrl: "",
+    liveUrl: "https://mohamedkhaled8437.github.io/pato-restaurant/",
+    githubUrl: "https://github.com/MohamedKhaled8437/pato-restaurant",
     image: "/projects/pato.jpg",
   },
   {
@@ -139,9 +155,8 @@ export const projects: ProjectItem[] = [
       "Responsive Design",
     ],
     features: [
-      "Custom responsive storefront pages built with Elementor",
+      "Custom responsive storefront pages built with Elementor and theme customization",
       "Product catalog, category filtering, and WooCommerce plugin setup",
-      "Theme customization and mobile-first responsive styling",
     ],
     liveUrl: "",
     githubUrl: "",
@@ -155,6 +170,8 @@ export const skillGroups: SkillGroup[] = [
     items: [
       "PHP",
       "Laravel",
+      "Laravel Eloquent",
+      "Middleware",
       "MySQL",
       "OOP",
       "SQL",

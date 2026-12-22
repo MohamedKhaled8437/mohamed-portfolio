@@ -18,12 +18,15 @@ import {
   FaPaintBrush,
   FaPlug,
   FaMobileAlt,
+  FaShieldAlt,
 } from "react-icons/fa";
 import { SiPhp, SiLaravel, SiTailwindcss, SiMysql } from "react-icons/si";
 
 const iconMap: Record<string, React.ReactNode> = {
   PHP: <SiPhp size={22} />,
   Laravel: <SiLaravel size={22} />,
+  "Laravel Eloquent": <FaDatabase size={20} />,
+  Middleware: <FaShieldAlt size={20} />,
   MySQL: <SiMysql size={22} />,
   OOP: <FaCubes size={20} />,
   SQL: <FaDatabase size={20} />,
