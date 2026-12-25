@@ -104,7 +104,7 @@ export const trainings: TrainingItem[] = [
     description:
       "Completed a 40-hour WordPress training program at Creativa Innovation Hub in Mansoura (operated by Visioneering). Gained practical experience in Elementor and theme customization alongside plugin management and responsive website development.",
     highlights: [
-      "Built responsive business and e-commerce layouts using WordPress and Elementor with theme customization. (Credential ID: 09672e5)",
+      "Built responsive business and e-commerce layouts using WordPress and Elementor with theme customization.",
       "Configured plugins and customized themes for desktop and mobile responsiveness.",
     ],
     tags: ["WordPress", "Elementor", "Theme Customization", "Responsive Design"],
