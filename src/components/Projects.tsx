@@ -72,7 +72,7 @@ export default function Projects() {
                         <FaCode size={22} />
                       </div>
                       <span className="text-sm font-semibold text-white/90">
-                        {project.title.split("—")[0].trim()}
+                        {project.title.split("-")[0].trim()}
                       </span>
                       <span className="text-xs text-cyan-400/70 mt-1">
                         {project.techStack.slice(0, 3).join(" • ")}

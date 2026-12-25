@@ -43,10 +43,10 @@ export const personalInfo = {
   title: "Full Stack PHP Developer | Backend-Focused",
   subtitle: "Full Stack PHP Developer | Backend-Focused",
   heroDescription:
-    "Full Stack PHP Developer and Computers & Information student at Mansoura University, with hands-on experience in PHP, Laravel, Eloquent ORM, Middleware, and MySQL. Backend-focused, with a strong interest in building scalable web applications, RESTful APIs, and efficient database solutions.",
+    "Full Stack PHP Developer and third-year Computers and Information student at Mansoura University. Experienced in building web applications with PHP and Laravel using Eloquent ORM and Middleware alongside MySQL. Focused on backend development with RESTful APIs and clean database design.",
   email: "mohamedkhaled8437@gmail.com",
   phone: "+20 1018800983",
-  location: "Mansoura, Egypt",
+  location: "Mansoura - Egypt",
   portfolioUrl: "https://mohamed-portfolio-bice-seven.vercel.app",
   linkedin: "https://www.linkedin.com/in/mohamed-khaled-132558375",
   github: "https://github.com/MohamedKhaled8437",
@@ -57,16 +57,16 @@ export const personalInfo = {
 
 export const aboutMe = {
   paragraphs: [
-    "I'm Mohamed Khaled, a third-year student at the Faculty of Computers & Information, Mansoura University, and a Backend-focused Full Stack PHP Developer.",
-    "I'm currently attending the 4-month Full Stack PHP training program at NTI (1 Oct 2026 – Jan 2027, 4 Months · In Progress), gaining practical experience in PHP, Laravel, Laravel Eloquent, custom Middleware, Laravel Queue Workers, MySQL, RESTful APIs, and relational database design.",
-    "Additionally, I have supplementary knowledge of WordPress, Elementor, and website customization tools for building responsive websites.",
-    "I'm passionate about developing efficient backend solutions, writing clean and scalable code, and gaining real-world experience through collaborative software projects.",
+    "I'm Mohamed Khaled - a third-year student at the Faculty of Computers & Information at Mansoura University and a Backend-focused Full Stack PHP Developer.",
+    "I'm currently attending the 4-month Full Stack PHP training program at NTI (1 Oct 2026 - Jan 2027 - In Progress) gaining hands-on experience in PHP and Laravel using Eloquent ORM and Middleware with Queue Workers and MySQL alongside RESTful APIs and relational database design.",
+    "I also have supplementary knowledge of WordPress and Elementor with website customization tools for building responsive websites.",
+    "I'm focused on developing efficient backend solutions with clean code and gaining real-world experience through collaborative software projects.",
   ],
   highlights: [
-    "🎓 3rd Year — Faculty of Computers & Information, Mansoura University",
+    "🎓 3rd Year - Faculty of Computers & Information - Mansoura University",
     "🏢 Department of Systems and Information",
-    "📜 NTI Full Stack PHP Training (1 Oct 2026 – Jan 2027 · 4 Months · In Progress)",
-    "🌐 Creativa WordPress with AI Training (40 Hours) — Completed",
+    "📜 NTI Full Stack PHP Training (1 Oct 2026 - Jan 2027 | 4 Months | In Progress)",
+    "🌐 Creativa WordPress with AI Training (40 Hours) - Completed",
     "💻 Focused on Backend Development using PHP & Laravel.",
   ],
 };
@@ -76,13 +76,13 @@ export const trainings: TrainingItem[] = [
     title: "Full Stack PHP Development Trainee (4-Month Program)",
     organization: "National Telecommunication Institute (NTI)",
     organizationUrl: "",
-    date: "1 Oct 2026 – Jan 2027 (4 Months · In Progress)",
-    location: "Mansoura, Egypt",
+    date: "1 Oct 2026 - Jan 2027 (4 Months - In Progress)",
+    location: "Mansoura - Egypt",
     description:
-      "Currently enrolled in a 4-month intensive Full Stack PHP training program (1 Oct 2026 – Jan 2027, In Progress) covering PHP, Laravel, Laravel Eloquent ORM, Middleware, Laravel Queue Workers, MySQL, and modern web development practices. Building web applications applying MVC architecture, RESTful APIs, authentication flows, and database design.",
+      "Currently enrolled in a 4-month Full Stack PHP training program (1 Oct 2026 - Jan 2027) covering PHP and Laravel with Eloquent ORM and Middleware plus Queue Workers and MySQL. Building web applications with MVC architecture and RESTful APIs alongside authentication flows and database design.",
     highlights: [
-      "Developing backend modules with Laravel, Eloquent ORM relationships, custom route Middleware, and Queue Workers.",
-      "Designing normalized MySQL schemas, implementing authentication flows, and building RESTful APIs.",
+      "Developing backend modules with Laravel using Eloquent ORM relationships and custom route Middleware plus Queue Workers.",
+      "Designing normalized MySQL database schemas with authentication flows and RESTful APIs.",
     ],
     tags: [
       "PHP",
@@ -97,15 +97,15 @@ export const trainings: TrainingItem[] = [
     title: "AI-Powered WordPress Training Program (40 Hours)",
     organization: "Creativa Innovation Hub (ITIDA / TIEC)",
     organizationUrl: "",
-    date: "28 Oct 2026 – 22 Nov 2026",
-    location: "Mansoura, Egypt",
+    date: "28 Oct 2026 - 22 Nov 2026",
+    location: "Mansoura - Egypt",
     credentialId: "09672e5",
     certificateImage: "/certificates/creativa-wordpress.jpg",
     description:
-      "Completed a 40-hour AI-Powered WordPress training program at Creativa Innovation Hub, Mansoura (operated by Visioneering). Gained hands-on experience in Elementor, theme customization, plugin management, and responsive website development.",
+      "Completed a 40-hour WordPress training program at Creativa Innovation Hub in Mansoura (operated by Visioneering). Gained practical experience in Elementor and theme customization alongside plugin management and responsive website development.",
     highlights: [
-      "Built responsive e-commerce and business layouts using WordPress, Elementor, and theme customization.",
-      "Configured plugins and applied AI-assisted workflows for content structuring and UI optimization.",
+      "Built responsive business and e-commerce layouts using WordPress and Elementor with theme customization. (Credential ID: 09672e5)",
+      "Configured plugins and customized themes for desktop and mobile responsiveness.",
     ],
     tags: ["WordPress", "Elementor", "Theme Customization", "Responsive Design"],
   },
@@ -116,7 +116,7 @@ export const projects: ProjectItem[] = [
     title: "HR & Payroll Management System",
     roleTag: "Backend & Full Stack",
     description:
-      "Full-stack HR & Payroll web application built with Laravel 13, PHP 8.3+, Laravel Eloquent ORM, and custom RoleMiddleware. Manages employees, branches, departments, job titles, and monthly salary cycles with role-based access control, Excel (.xlsx) export, and Laravel Queue Workers for email payslips.",
+      "Full-stack HR and Payroll web application built with Laravel 13 and PHP 8.3+ using Eloquent ORM and custom RoleMiddleware. Manages employees across branches and departments along with monthly salary cycles with role-based access control and Excel (.xlsx) export plus Laravel Queue Workers for email payslips. Implemented PHPUnit tests to verify core application functionality.",
     techStack: [
       "PHP 8.3+",
       "Laravel 13",
@@ -128,8 +128,8 @@ export const projects: ProjectItem[] = [
       "Bootstrap",
     ],
     features: [
-      "Implemented custom RoleMiddleware and Laravel Eloquent relationships across 7 relational models",
-      "Built an HR & Payroll Dashboard with workforce analytics, dynamic filtering, Excel (.xlsx) export, and queued email payslips verified with PHPUnit tests",
+      "Implemented custom RoleMiddleware and Laravel Eloquent relationships across 7 database models",
+      "Built an HR and Payroll dashboard with workforce stats and search filters plus Excel (.xlsx) export and queued email payslips",
     ],
     liveUrl: "",
     githubUrl: "https://github.com/MohamedKhaled8437/hr-payroll-system",
@@ -150,24 +150,24 @@ export const projects: ProjectItem[] = [
     ],
   },
   {
-    title: "Pato — Restaurant Landing Page",
+    title: "Pato - Restaurant Landing Page",
     roleTag: "Frontend",
     description:
-      "Responsive multi-page restaurant website featuring an elegant layout with smooth scroll navigation, interactive menu filtering, reservation booking form, photo gallery, and testimonials carousel — built with HTML5, CSS3, Bootstrap, and JavaScript.",
+      "Responsive multi-page restaurant website with smooth navigation and an interactive food menu with category filtering plus a table reservation form and photo gallery built with HTML5 and CSS3 alongside Bootstrap and JavaScript.",
     techStack: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Responsive Design"],
     features: [
-      "Interactive Menu with Category Filtering and Responsive Multi-Section Layout",
-      "Table Reservation Form, Image Gallery, and Testimonials Carousel",
+      "Interactive menu filtering with responsive layout across desktop and mobile",
+      "Table reservation form with image gallery and customer testimonials section",
     ],
     liveUrl: "https://mohamedkhaled8437.github.io/pato-restaurant/",
     githubUrl: "https://github.com/MohamedKhaled8437/pato-restaurant",
     image: "/projects/pato.jpg",
   },
   {
-    title: "Garderobe — WordPress E-Commerce Store",
+    title: "Garderobe - WordPress E-Commerce Store",
     roleTag: "CMS",
     description:
-      "Designed and built a responsive Arabic/English WordPress e-commerce storefront (Garderobe) using Elementor, theme customization, and WooCommerce plugin management. Features product showcases, category blocks, newsletter signup, and mobile-first styling.",
+      "Responsive bilingual WordPress e-commerce storefront (Garderobe) built with Elementor and theme customization alongside WooCommerce plugin configuration and product category blocks with mobile-first styling.",
     techStack: [
       "WordPress",
       "Elementor",
@@ -177,7 +177,7 @@ export const projects: ProjectItem[] = [
     ],
     features: [
       "Custom responsive storefront pages built with Elementor and theme customization",
-      "Product catalog, category filtering, and WooCommerce plugin setup",
+      "Product catalog setup with category filtering and WooCommerce plugins",
     ],
     liveUrl: "",
     githubUrl: "",
@@ -229,11 +229,11 @@ export const skillGroups: SkillGroup[] = [
 export const education = [
   {
     degree: "Bachelor of Computers and Information",
-    institution: "Faculty of Computers & Information — Mansoura University",
+    institution: "Faculty of Computers & Information - Mansoura University",
     department: "Department of Systems and Information",
-    date: "2024 – 2028 (Expected Graduation: 2028)",
+    date: "2024 - 2028 (Expected Graduation: 2028)",
     description:
-      "Currently in the third year in the Department of Systems and Information, focusing on software engineering, backend development, and database systems.",
+      "Currently in the third year in the Department of Systems and Information focusing on software engineering and backend development alongside database systems.",
   },
 ];
 

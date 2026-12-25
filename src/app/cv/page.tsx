@@ -151,7 +151,7 @@ export default function CVPage() {
             {skillGroups.map((group) => (
               <p key={group.category}>
                 <span className="font-bold text-black">{group.category}: </span>
-                <span>{group.items.join(", ")}</span>
+                <span>{group.items.join(" | ")}</span>
               </p>
             ))}
           </div>
@@ -210,7 +210,7 @@ export default function CVPage() {
                     {project.title}
                   </h3>
                   <span className="text-[10px] text-gray-700">
-                    {project.techStack.join(", ")}
+                    {project.techStack.join(" | ")}
                   </span>
                 </div>
                 <p className="text-[10.5px] text-gray-800 mt-0.5">
